@@ -124,7 +124,7 @@ Me chamo Breno Caxias Júlio, tenho 23 anos e sou natural do Ceará. Atualmente,
         align="left" 
         alt="GitHub Stats" 
         height="200"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=brenocaxias&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=brenocaxias&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8" 
     />
 
 </p>
